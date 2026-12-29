@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'dev.shopforge'
-version = '1.0.0'
+version = '1.0'
 description = 'GUI shop plugin that buys and sells using any CoinForge coin.'
 
 repositories {

@@ -42,8 +42,11 @@ gradle build
 ```
 
 Output jars:
-- `CoinForge/build/libs/CoinForge-1.1.0.jar`
-- `ShopForge/build/libs/ShopForge-1.0.0.jar`
+- `CoinForge/build/libs/CoinForge-1.0.jar`
+- `ShopForge/build/libs/ShopForge-1.0.jar`
+
+See each module's `CHANGELOG.md` ([CoinForge](CoinForge/CHANGELOG.md),
+[ShopForge](ShopForge/CHANGELOG.md)) for version history.
 
 Drop **both** into your server's `plugins/` folder — ShopForge hard-depends
 on CoinForge and won't enable without it.
